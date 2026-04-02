@@ -1,0 +1,10 @@
+*.zip
+*/.idea
+*.pdf 
+*.txt
+*.exe
+vgcore.*
+*.out
+main*
+callgrind*
+1/
